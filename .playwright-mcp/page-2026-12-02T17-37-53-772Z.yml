@@ -1,0 +1,33 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: https://quickpizza.grafana.com
+        - img "logo" [ref=e8]
+      - paragraph [ref=e9]: QuickPizza
+    - generic [ref=e10]:
+      - link "Login" [ref=e13] [cursor=pointer]:
+        - /url: /login
+      - generic [ref=e14] [cursor=pointer]:
+        - checkbox "Advanced" [active] [ref=e15]
+        - generic [ref=e17]: Advanced
+  - generic [ref=e18]: "\"Anyone who says that money cannot buy happiness has clearly never spent their money on pizza.\" - Oscar Wilde"
+  - generic [ref=e21]:
+    - heading "Looking to break out of your pizza routine?" [level=1] [ref=e22]
+    - heading "QuickPizza has your back!" [level=2] [ref=e23]
+    - paragraph [ref=e24]: With just one click, you'll discover new and exciting pizza combinations that you never knew existed.
+    - button "Pizza, Please!" [ref=e26] [cursor=pointer]
+    - paragraph
+    - generic [ref=e83]: "500: Failed to get pizza recommendation. Please try again."
+    - paragraph
+  - contentinfo [ref=e27]:
+    - paragraph [ref=e29]: Made with ❤️ by QuickPizza Labs.
+    - paragraph [ref=e31]: "WebSocket visitor ID: 599864"
+    - paragraph [ref=e33]:
+      - text: Looking for the admin page?
+      - link "Click here" [ref=e34] [cursor=pointer]:
+        - /url: /admin
+    - paragraph [ref=e36]:
+      - text: Contribute to QuickPizza on
+      - link "GitHub" [ref=e37] [cursor=pointer]:
+        - /url: https://github.com/grafana/quickpizza

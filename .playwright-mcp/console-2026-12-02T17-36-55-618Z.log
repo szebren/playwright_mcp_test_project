@@ -1,0 +1,4 @@
+[   -3808ms] [WARNING] Grafana Faro is not configured. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[   -3807ms] [LOG] Initializing Grafana Faro to 'undefined' @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[   -3807ms] [ERROR] Faro
+ either "url" or "transports" must be defined @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1

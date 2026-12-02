@@ -1,0 +1,24 @@
+- generic [ref=f1e4]:
+  - generic [ref=f1e8]:
+    - heading "QuickPizza User Login" [level=1] [ref=f1e9]
+    - generic [ref=f1e10]:
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: "Username (hint: default)"
+        - 'textbox "Username (hint: default)" [ref=f1e13]': nouser-123
+      - generic [ref=f1e14]:
+        - generic [ref=f1e15]: "Password (hint: 12345678)"
+        - 'textbox "Password (hint: 12345678)" [ref=f1e16]': wrong-123
+      - button "Sign in" [active] [ref=f1e17] [cursor=pointer]
+    - paragraph [ref=f1e18]:
+      - text: "Tip: You can create a new user via the"
+      - code [ref=f1e19]: POST http://quickpizza.grafana.com/api/users
+      - text: endpoint. Attach a JSON payload with
+      - code [ref=f1e20]: username
+      - text: and
+      - code [ref=f1e21]: password
+      - text: keys.
+    - generic [ref=f1e27]: "Login failed: Unauthorized"
+  - contentinfo [ref=f1e22]:
+    - paragraph [ref=f1e24]:
+      - link "Back to main page" [ref=f1e25] [cursor=pointer]:
+        - /url: /

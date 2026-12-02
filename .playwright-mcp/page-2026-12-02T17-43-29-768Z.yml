@@ -1,0 +1,12 @@
+- generic [ref=f2e4]:
+  - generic [ref=f2e28]:
+    - generic [ref=f2e29]:
+      - heading "Your Pizza Ratings:" [level=2] [ref=f2e30]
+      - list [ref=f2e31]:
+        - listitem [ref=f2e32]: No ratings yet
+    - button "Clear Ratings" [ref=f2e33] [cursor=pointer]
+    - button "Logout" [ref=f2e34] [cursor=pointer]
+  - contentinfo [ref=f2e22]:
+    - paragraph [ref=f2e24]:
+      - link "Back to main page" [ref=f2e25] [cursor=pointer]:
+        - /url: /

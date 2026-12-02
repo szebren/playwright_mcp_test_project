@@ -1,0 +1,16 @@
+{
+  // k6 scripts: type-checked against k6's own APIs (not Node).
+  // Check with: npx tsc --noEmit -p tests/performance
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "types": ["k6"],
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true
+  },
+  "include": ["./**/*.ts"]
+}

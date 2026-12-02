@@ -1,0 +1,5 @@
+[      82ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:3333/login:0
+[     119ms] [WARNING] Grafana Faro is not configured. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[     119ms] [LOG] Initializing Grafana Faro to 'undefined' @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[     119ms] [ERROR] Faro
+ either "url" or "transports" must be defined @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1

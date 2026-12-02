@@ -1,0 +1,5 @@
+[   -2098ms] [WARNING] Grafana Faro is not configured. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[   -2098ms] [LOG] Initializing Grafana Faro to 'undefined' @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[   -2097ms] [ERROR] Faro
+ either "url" or "transports" must be defined @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[    6365ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3333/api/pizza:0

@@ -1,0 +1,403 @@
+[      93ms] [WARNING] Grafana Faro is not configured. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[      94ms] [LOG] Initializing Grafana Faro to 'undefined' @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[      94ms] [ERROR] Faro
+ either "url" or "transports" must be defined @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18155ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18441ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18538ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18620ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18771ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   18922ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19054ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19171ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19271ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19336ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19437ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19537ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   19671ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   26970ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42337ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42421ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42488ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42553ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42671ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   42978ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   65770ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   70570ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   72920ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   73137ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   73272ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   73588ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   73954ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   74237ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   74355ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   74420ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   74538ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   75289ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   75639ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   75737ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   75805ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   75922ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   76421ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   76687ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77059ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77191ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77270ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77372ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77439ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77723ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77871ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   77954ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   78019ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90006ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90520ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90588ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90654ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90787ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   90904ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91020ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91121ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91404ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91454ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91537ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   91988ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92087ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92388ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92454ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92555ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92686ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92769ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92905ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   92970ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93104ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93206ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93341ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93404ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93522ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93587ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93655ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   93807ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94089ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94188ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94294ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94460ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94593ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94724ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   94790ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95073ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95140ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95223ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95533ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95605ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   95970ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96206ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96303ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96388ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96523ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96621ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96687ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96822ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   96937ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97091ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97187ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97321ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97422ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97523ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97622ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97754ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97838ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   97939ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98022ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98106ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98237ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98337ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98437ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98672ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98805ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98920ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[   98956ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3333/api/pizza:0
+[  105871ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106120ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106422ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106573ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106691ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106803ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  106938ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107020ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107154ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107239ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107305ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107404ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107488ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107554ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107689ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  107939ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108087ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108520ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108605ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108672ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108794ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108853ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  108954ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109072ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109187ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109255ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109370ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109471ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109555ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109906ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  109987ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110054ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110389ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110505ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110620ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110722ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  110855ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111003ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111121ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111220ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111304ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111622ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111721ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  111988ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  112121ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  112238ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  112371ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  112488ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113022ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113154ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113221ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113321ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113453ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113570ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113672ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113788ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  113905ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114006ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114071ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114138ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114237ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114354ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114454ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114538ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114654ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114788ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  114870ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115041ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115171ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115286ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115387ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115486ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115571ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115704ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115838ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  115922ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  116054ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  116171ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  116255ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  116353ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  116471ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  133514ms] [WARNING] Grafana Faro is not configured. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[  133514ms] [LOG] Initializing Grafana Faro to 'undefined' @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:153
+[  133514ms] [ERROR] Faro
+ either "url" or "transports" must be defined @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  133755ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1
+[  133766ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3333/api/ratings:0
+[  139400ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3333/api/ratings:0
+[  139435ms] [ERROR] Faro
+ Attempted to create a new user action while one is already running. This is not possible. @ http://localhost:3333/_app/immutable/entry/app.C0osWPDN.js:1

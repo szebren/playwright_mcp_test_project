@@ -1,0 +1,15 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local secrets (see .env.example)
+.env
+
+# k6 summaries
+tests/performance/results/*
+!tests/performance/results/.gitkeep
